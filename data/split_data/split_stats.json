@@ -1,0 +1,19 @@
+ {
+    "summary": {
+        "train": 3990,
+        "val": 1139,
+        "test": 569
+    },
+    "classes": {
+        "georges": {
+            "train": 1652,
+            "val": 472,
+            "test": 235
+        },
+        "non_georges": {
+            "train": 2338,
+            "val": 667,
+            "test": 334
+        }
+    }
+}
