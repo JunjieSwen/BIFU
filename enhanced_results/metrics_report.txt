@@ -1,11 +1,11 @@
 ============================================================
-模型评估报告
+Model Evaluation Report
 ============================================================
 
-评估时间: 2025-09-14T15:43:47.403936
-类别: georges, non_georges
+Evaluation Time: 2025-09-15T21:48:46.459190
+Classes: georges, non_georges
 
-性能指标:
+Performance Metrics:
 ----------------------------------------
 accuracy: 0.8401
 precision_weighted: 0.8398
@@ -20,21 +20,21 @@ precision_1: 0.8605
 recall_1: 0.8683
 f1_1: 0.8644
 
-详细分析:
+Detailed Analysis:
 ----------------------------------------
-整体准确率: 0.8401
-加权精确率: 0.8398
-加权召回率: 0.8401
-加权F1分数: 0.8399
+Overall Accuracy: 0.8401
+Weighted Precision: 0.8398
+Weighted Recall: 0.8401
+Weighted F1-Score: 0.8399
 Cohen's Kappa: 0.6695
 ROC AUC: 0.9079
 
-georges类别性能:
-  精确率: 0.8103
-  召回率: 0.8000
-  F1分数: 0.8051
+georgesperformance:
+  Precision : 0.8103
+  Recall : 0.8000
+  F1 Score: 0.8051
 
-non_georges类别性能:
-  精确率: 0.8605
-  召回率: 0.8683
-  F1分数: 0.8644
+non_georgesperformance:
+  Precision: 0.8605
+  Recall: 0.8683
+  F1 Score: 0.8644
